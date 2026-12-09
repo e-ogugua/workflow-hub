@@ -193,7 +193,7 @@ Full-stack developer and AI enthusiast specializing in modern web technologies a
 
 ### Professional Profiles
 - Portfolio: [ceodev.vercel.app](https://ceodev.vercel.app)
-- LinkedIn: [linkedin.com/in/emmanuel-ogugua](https://linkedin.com/in/emmanuel-ogugua)
+- LinkedIn: [linkedin.com/in/emmanuelogugua](https://linkedin.com/in/emmanuelogugua)
 - GitHub: [github.com/e-ogugua](https://github.com/e-ogugua)
 
 ### Contact
