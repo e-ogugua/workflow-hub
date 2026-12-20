@@ -18,3 +18,16 @@ test.describe("Navigation", () => {
     await expect(page.locator("body")).toBeVisible();
   });
 });
+
+test("Content Hub filters and opens a resource with Enter", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const hub = page.getByRole("region", { name: "Content Hub" });
+  await hub.getByRole("button", { name: "Ethics", exact: true }).click();
+  await expect(hub.getByRole("article")).toHaveCount(1);
+  const link = hub.getByRole("link", { name: /AI Ethics in Content Creation/ });
+  await expect(link).toBeVisible();
+  await link.press("Enter");
+  await expect(page).toHaveURL(/\/content\/2$/);
+});
