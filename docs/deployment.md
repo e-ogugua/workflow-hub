@@ -7,6 +7,7 @@ Comprehensive instructions for deploying Workflow Hub to production environments
 Workflow Hub supports multiple deployment platforms and strategies to meet different requirements and infrastructure preferences.
 
 ### Supported Platforms
+
 - **Vercel** (Recommended) - Optimized for React applications
 - **Netlify** - Static site hosting with edge functions
 - **AWS** - Full infrastructure control
@@ -17,6 +18,7 @@ Workflow Hub supports multiple deployment platforms and strategies to meet diffe
 ### Automatic Deployment
 
 1. **Connect Repository**
+
    ```bash
    # Push code to GitHub
    git add .
@@ -68,6 +70,7 @@ vercel --prod
    - Publish directory: `dist`
 
 2. **Environment Variables**
+
    ```bash
    VITE_APP_TITLE="Workflow Hub"
    VITE_API_URL="https://api.workflow-hub.com"
@@ -140,17 +143,20 @@ docker push registry.example.com/workflow-hub:latest
 ### S3 + CloudFront Setup
 
 1. **Build Application**
+
    ```bash
    npm run build
    ```
 
 2. **Configure AWS CLI**
+
    ```bash
    aws configure
    # Enter AWS credentials and default region
    ```
 
 3. **Deploy to S3**
+
    ```bash
    # Create S3 bucket
    aws s3 mb s3://workflow-hub-bucket
@@ -191,6 +197,7 @@ eb deploy
 ### Asset Optimization
 
 #### Image Optimization
+
 ```bash
 # Install image optimization tools
 npm install --save-dev sharp
@@ -205,6 +212,7 @@ export default {
 ```
 
 #### Bundle Analysis
+
 ```bash
 # Analyze bundle size
 npm install --save-dev vite-bundle-analyzer
@@ -225,19 +233,28 @@ export default {
 ### CDN Configuration
 
 #### Static Asset CDN
+
 - Upload assets to CloudFlare R2 or AWS CloudFront
 - Update asset URLs in build configuration
 - Configure cache headers for optimal performance
 
 #### Font Loading Optimization
+
 ```html
 <!-- Preload critical fonts -->
-<link rel="preload" href="/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link
+  rel="preload"
+  href="/fonts/inter-var.woff2"
+  as="font"
+  type="font/woff2"
+  crossorigin
+/>
 ```
 
 ## Environment Configuration
 
 ### Development Environment
+
 ```bash
 # .env.local
 VITE_APP_TITLE="Workflow Hub (Dev)"
@@ -247,6 +264,7 @@ VITE_DEBUG_MODE=true
 ```
 
 ### Staging Environment
+
 ```bash
 # .env.staging
 VITE_APP_TITLE="Workflow Hub (Staging)"
@@ -256,6 +274,7 @@ VITE_DEBUG_MODE=false
 ```
 
 ### Production Environment
+
 ```bash
 # .env.production
 VITE_APP_TITLE="Workflow Hub"
@@ -269,9 +288,10 @@ VITE_DEBUG_MODE=false
 ### Performance Monitoring
 
 #### Core Web Vitals
+
 ```javascript
 // Web vitals monitoring
-import { getCLS, getFID, getFCP, getLCP, getTTFB } from 'web-vitals';
+import { getCLS, getFID, getFCP, getLCP, getTTFB } from "web-vitals";
 
 getCLS(console.log);
 getFID(console.log);
@@ -281,6 +301,7 @@ getTTFB(console.log);
 ```
 
 #### Real User Monitoring (RUM)
+
 ```bash
 # Integrate with analytics service
 npm install @vercel/analytics
@@ -300,6 +321,7 @@ ReactDOM.render(
 ### Error Tracking
 
 #### Sentry Integration
+
 ```bash
 npm install @sentry/react @sentry/tracing
 
@@ -319,24 +341,29 @@ Sentry.init({
 
 ```html
 <!-- Add to index.html -->
-<meta http-equiv="Content-Security-Policy" content="
+<meta
+  http-equiv="Content-Security-Policy"
+  content="
   default-src 'self';
   script-src 'self' 'unsafe-inline' 'unsafe-eval';
   style-src 'self' 'unsafe-inline';
   font-src 'self' data:;
   img-src 'self' data: https:;
   connect-src 'self' https://api.workflow-hub.com;
-">
+"
+/>
 ```
 
 ### HTTPS Configuration
 
 #### SSL Certificate Setup
+
 - Use Let's Encrypt for free SSL certificates
 - Configure automatic renewal
 - Set up HTTP to HTTPS redirects
 
 #### Security Headers
+
 ```bash
 # Netlify _headers file
 /*
@@ -352,18 +379,21 @@ Sentry.init({
 ### Custom Domain Setup
 
 #### Vercel Custom Domain
+
 1. Add domain in Vercel dashboard
 2. Configure DNS records
 3. Set up SSL certificate
 4. Configure redirects
 
 #### Netlify Custom Domain
+
 1. Add domain in Netlify dashboard
 2. Update DNS records
 3. Configure HTTPS settings
 4. Set up domain redirects
 
 ### DNS Configuration
+
 ```bash
 # Required DNS records
 Type: A
@@ -417,12 +447,14 @@ module.exports = {
 ### Emergency Rollback
 
 #### Vercel Rollback
+
 1. Navigate to Vercel dashboard
 2. Select project and deployment
 3. Click "Rollback" to previous version
 4. Confirm rollback deployment
 
 #### Manual Rollback
+
 ```bash
 # Deploy specific commit
 git checkout <previous-commit>
@@ -436,6 +468,7 @@ vercel --prod
 ```
 
 ### Data Rollback Considerations
+
 - Ensure database backups are current
 - Test rollback in staging environment first
 - Notify users of potential service interruption
@@ -446,17 +479,20 @@ vercel --prod
 ### Hosting Costs
 
 #### Vercel Optimization
+
 - Use hobby plan for small projects
 - Optimize build minutes usage
 - Configure automatic scaling
 - Monitor bandwidth usage
 
 #### Netlify Optimization
+
 - Use build minute allocation efficiently
 - Configure form handling limits
 - Monitor function execution time
 
 ### Performance Budget
+
 - **Bundle size**: < 150 kB gzipped
 - **Image size**: < 100 kB per image
 - **API calls**: < 50 per page load
@@ -467,6 +503,7 @@ vercel --prod
 ### Common Issues
 
 #### Build Failures
+
 ```bash
 # Check build logs
 vercel logs
@@ -480,6 +517,7 @@ npx tsc --noEmit
 ```
 
 #### Runtime Errors
+
 ```bash
 # Check browser console
 # Verify environment variables
@@ -488,6 +526,7 @@ npx tsc --noEmit
 ```
 
 #### Performance Issues
+
 ```bash
 # Analyze bundle size
 npm run build -- --analyze
@@ -500,12 +539,14 @@ npm run build -- --analyze
 ### Support Channels
 
 #### Development Support
+
 - Check deployment logs in platform dashboard
 - Review environment variable configuration
 - Test with different browsers and devices
 - Consult platform documentation
 
 #### Production Issues
+
 - Monitor error tracking service
 - Check performance monitoring dashboards
 - Review user feedback and reports
@@ -514,12 +555,14 @@ npm run build -- --analyze
 ## Compliance and Legal
 
 ### GDPR Compliance
+
 - Implement proper data handling
 - Configure cookie consent
 - Set up data retention policies
 - Provide user data export functionality
 
 ### Accessibility Compliance
+
 - Maintain WCAG 2.1 AA standards
 - Regular accessibility audits
 - Screen reader compatibility testing
@@ -530,18 +573,21 @@ npm run build -- --analyze
 ### Regular Tasks
 
 #### Weekly
+
 - Review performance metrics
 - Check for security vulnerabilities
 - Update dependencies
 - Monitor user feedback
 
 #### Monthly
+
 - Full accessibility audit
 - Performance optimization review
 - Content freshness check
 - Backup verification
 
 #### Quarterly
+
 - Major dependency updates
 - Architecture review
 - Security assessment
@@ -550,6 +596,7 @@ npm run build -- --analyze
 ### Update Procedures
 
 #### Dependency Updates
+
 ```bash
 # Check for outdated packages
 npm outdated
@@ -563,6 +610,7 @@ npm run build
 ```
 
 #### Security Updates
+
 ```bash
 # Audit vulnerabilities
 npm audit
@@ -577,6 +625,7 @@ npm update
 ## Support and Contact
 
 For deployment support:
+
 - Check platform documentation first
 - Review deployment logs and error messages
 - Test in staging environment before production
@@ -584,4 +633,4 @@ For deployment support:
 
 ---
 
-*This deployment guide ensures reliable, scalable, and secure production deployment of Workflow Hub across multiple platforms and environments.*
+_This deployment guide ensures reliable, scalable, and secure production deployment of Workflow Hub across multiple platforms and environments._

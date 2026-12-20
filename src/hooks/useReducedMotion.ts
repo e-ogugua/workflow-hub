@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
 // Custom hook for respecting user's motion preferences
 export const useReducedMotion = () => {
@@ -6,7 +6,7 @@ export const useReducedMotion = () => {
 
   useEffect(() => {
     // Check initial preference
-    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
     setPrefersReducedMotion(mediaQuery.matches);
 
     // Listen for changes
@@ -14,11 +14,11 @@ export const useReducedMotion = () => {
       setPrefersReducedMotion(e.matches);
     };
 
-    mediaQuery.addEventListener('change', handleChange);
+    mediaQuery.addEventListener("change", handleChange);
 
     // Cleanup
     return () => {
-      mediaQuery.removeEventListener('change', handleChange);
+      mediaQuery.removeEventListener("change", handleChange);
     };
   }, []);
 
@@ -29,16 +29,14 @@ export const useReducedMotion = () => {
 export const getAnimationProps = <T>(
   prefersReducedMotion: boolean,
   animatedProps: T,
-  staticProps: Partial<T> = {}
+  staticProps: Partial<T> = {},
 ): T => {
   return prefersReducedMotion ? (staticProps as T) : animatedProps;
 };
 
 // Performance-optimized animation variants with reduced motion support
 export const createResponsiveVariants = (prefersReducedMotion: boolean) => ({
-  hidden: prefersReducedMotion
-    ? { opacity: 0 }
-    : { opacity: 0, y: 20 },
+  hidden: prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 20 },
   visible: prefersReducedMotion
     ? { opacity: 1 }
     : {
@@ -46,9 +44,9 @@ export const createResponsiveVariants = (prefersReducedMotion: boolean) => ({
         y: 0,
         transition: {
           duration: 0.6,
-          ease: "easeOut"
-        }
-      }
+          ease: "easeOut",
+        },
+      },
 });
 
 // Container variants with reduced motion support
@@ -56,9 +54,11 @@ export const createContainerVariants = (prefersReducedMotion: boolean) => ({
   hidden: { opacity: prefersReducedMotion ? 1 : 0 },
   visible: {
     opacity: 1,
-    transition: prefersReducedMotion ? {} : {
-      staggerChildren: 0.1,
-      delayChildren: 0.2
-    }
-  }
+    transition: prefersReducedMotion
+      ? {}
+      : {
+          staggerChildren: 0.1,
+          delayChildren: 0.2,
+        },
+  },
 });

@@ -49,7 +49,9 @@ export interface Category {
 }
 
 // Icon mapping function for converting string names to React components
-export const getIconComponent = (iconName: string): React.ComponentType<{ className?: string }> => {
+export const getIconComponent = (
+  iconName: string,
+): React.ComponentType<{ className?: string }> => {
   const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
     MessageSquare,
     Image,
@@ -75,7 +77,10 @@ export const getIconComponent = (iconName: string): React.ComponentType<{ classN
 };
 
 // Async function to load tools data
-export const loadToolsData = async (): Promise<{ tools: Tool[]; categories: Category[] }> => {
+export const loadToolsData = async (): Promise<{
+  tools: Tool[];
+  categories: Category[];
+}> => {
   try {
     // Load tools data from public folder (served at root by Vite)
     const toolsResponse = await fetch("/data/tools.json");

@@ -36,7 +36,11 @@
     "rating": 4.8,
     "users": "25M+",
     "pricing": "Paid",
-    "features": ["Ultra-Realistic Images", "Style Consistency", "Commercial Use"],
+    "features": [
+      "Ultra-Realistic Images",
+      "Style Consistency",
+      "Commercial Use"
+    ],
     "icon": "Image",
     "color": "from-purple-500 to-pink-600",
     "demoUrl": "https://midjourney.com",
@@ -386,7 +390,11 @@
     "demoUrl": "https://canva.com/magic-studio",
     "tags": ["Design", "Easy", "Professional"],
     "difficulty": "Beginner",
-    "useCases": ["Social media graphics", "Presentations", "Marketing materials"],
+    "useCases": [
+      "Social media graphics",
+      "Presentations",
+      "Marketing materials"
+    ],
     "alternatives": ["Adobe Firefly", "Midjourney"],
     "region": "Global",
     "trending": true,
@@ -545,7 +553,11 @@
     "rating": 4.5,
     "users": "3M+",
     "pricing": "Paid",
-    "features": ["Multi-PDF Analysis", "Enterprise Security", "API Integration"],
+    "features": [
+      "Multi-PDF Analysis",
+      "Enterprise Security",
+      "API Integration"
+    ],
     "icon": "FileText",
     "color": "from-green-600 to-teal-700",
     "demoUrl": "https://chatpdf.com",
@@ -630,7 +642,12 @@
     "demoUrl": "https://otter.ai",
     "tags": ["Transcription", "Meetings", "Teams"],
     "difficulty": "Beginner",
-    "useCases": ["Meeting notes", "Interviews", "Lectures", "Team collaboration"],
+    "useCases": [
+      "Meeting notes",
+      "Interviews",
+      "Lectures",
+      "Team collaboration"
+    ],
     "alternatives": ["Rev Teams", "Temi Business"],
     "region": "Global",
     "trending": true,
@@ -715,7 +732,12 @@
     "demoUrl": "https://tome.app",
     "tags": ["Presentations", "Stories", "Interactive"],
     "difficulty": "Beginner",
-    "useCases": ["Pitch decks", "Reports", "Storytelling", "Data presentations"],
+    "useCases": [
+      "Pitch decks",
+      "Reports",
+      "Storytelling",
+      "Data presentations"
+    ],
     "alternatives": ["Gamma", "Beautiful.ai"],
     "region": "Global",
     "trending": true,
@@ -805,7 +827,12 @@
     "demoUrl": "https://leonardo.ai",
     "tags": ["Gaming", "Art", "Creative"],
     "difficulty": "Intermediate",
-    "useCases": ["Game development", "Concept art", "NFTs", "Creative projects"],
+    "useCases": [
+      "Game development",
+      "Concept art",
+      "NFTs",
+      "Creative projects"
+    ],
     "alternatives": ["Midjourney V6", "Stable Diffusion XL"],
     "region": "Global",
     "trending": true,
@@ -957,7 +984,11 @@
     "rating": 4.6,
     "users": "800K+",
     "pricing": "Freemium",
-    "features": ["African Rhythms", "Cultural Instruments", "Traditional Styles"],
+    "features": [
+      "African Rhythms",
+      "Cultural Instruments",
+      "Traditional Styles"
+    ],
     "icon": "Music",
     "color": "from-red-500 to-orange-600",
     "demoUrl": "https://africanmusic.ai",
