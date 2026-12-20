@@ -7,7 +7,7 @@ on:
 
 jobs:
   ci:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -38,5 +38,5 @@ jobs:
 
       - name: E2E smoke (Playwright)
         run: |
-          npx playwright install --with-deps
+          npx playwright install --with-deps chromium
           npm run test:e2e -- --reporter=list
