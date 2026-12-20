@@ -10,7 +10,7 @@ export default [
   js.configs.recommended,
 
   // TypeScript configuration with modern parser
-  ...typescript.configs.recommended.map(config => ({
+  ...typescript.configs.recommended.map((config) => ({
     ...config,
     files: ["**/*.{ts,tsx}"],
   })),
@@ -43,7 +43,10 @@ export default [
       // Custom rules for this project
       "react/react-in-jsx-scope": "off", // Not needed in React 17+
       "react/prop-types": "off", // Using TypeScript for prop validation
-      "@typescript-eslint/no-unused-vars": ["error", { argsIgnorePattern: "^_" }],
+      "@typescript-eslint/no-unused-vars": [
+        "error",
+        { argsIgnorePattern: "^_" },
+      ],
       "@typescript-eslint/no-explicit-any": "warn",
     },
     settings: {
@@ -55,7 +58,11 @@ export default [
 
   // Test files configuration
   {
-    files: ["tests/**/*.{js,jsx,ts,tsx}", "**/*.test.{js,jsx,ts,tsx}", "**/*.spec.{js,jsx,ts,tsx}"],
+    files: [
+      "tests/**/*.{js,jsx,ts,tsx}",
+      "**/*.test.{js,jsx,ts,tsx}",
+      "**/*.spec.{js,jsx,ts,tsx}",
+    ],
     languageOptions: {
       globals: {
         ...globals.jest,

@@ -134,8 +134,8 @@ export default function ContentDetail({ content, onBack }: ContentDetailProps) {
               <h2>Introduction</h2>
               <p className="text-gray-300 leading-relaxed">
                 Welcome to this comprehensive guide on{" "}
-                {content.title.toLowerCase()}. In today&apos;s rapidly evolving AI
-                landscape, understanding how to effectively use AI tools is
+                {content.title.toLowerCase()}. In today&apos;s rapidly evolving
+                AI landscape, understanding how to effectively use AI tools is
                 crucial for both personal and professional development. This{" "}
                 {content.type} will walk you through everything you need to know
                 to get started and make the most of this powerful technology.
@@ -143,8 +143,8 @@ export default function ContentDetail({ content, onBack }: ContentDetailProps) {
 
               <h2>Getting Started</h2>
               <p className="text-gray-300 leading-relaxed">
-                Whether you&apos;re a complete beginner or looking to enhance your
-                existing skills, this section will provide you with the
+                Whether you&apos;re a complete beginner or looking to enhance
+                your existing skills, this section will provide you with the
                 foundational knowledge needed to begin your journey with AI
                 tools effectively.
               </p>
@@ -172,10 +172,10 @@ export default function ContentDetail({ content, onBack }: ContentDetailProps) {
 
               <h3>Step 2: Exploring the Interface</h3>
               <p className="text-gray-300 leading-relaxed">
-                Once you&apos;re logged in, take some time to explore the interface.
-                Familiarize yourself with the main features, navigation, and
-                available options. Many platforms offer interactive tutorials to
-                help you get started.
+                Once you&apos;re logged in, take some time to explore the
+                interface. Familiarize yourself with the main features,
+                navigation, and available options. Many platforms offer
+                interactive tutorials to help you get started.
               </p>
 
               <h2>Best Practices</h2>
@@ -213,11 +213,11 @@ export default function ContentDetail({ content, onBack }: ContentDetailProps) {
 
               <h2>Conclusion</h2>
               <p className="text-gray-300 leading-relaxed">
-                Congratulations on completing this {content.type}! You&apos;ve taken
-                an important step toward mastering AI tools. Remember that
+                Congratulations on completing this {content.type}! You&apos;ve
+                taken an important step toward mastering AI tools. Remember that
                 consistent practice and patience are key to becoming proficient.
-                Keep experimenting, stay curious, and don&apos;t hesitate to explore
-                other resources in our Content Hub.
+                Keep experimenting, stay curious, and don&apos;t hesitate to
+                explore other resources in our Content Hub.
               </p>
 
               <div className="mt-8 p-4 bg-ai-primary/10 rounded-lg border border-ai-primary/20">

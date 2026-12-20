@@ -29,6 +29,8 @@ export default function ToolComparison({
       onClick={onClose}
     >
       <motion.div
+        role="dialog"
+        aria-label="Tool Comparison"
         className="bg-slate-900 rounded-xl border border-white/20 p-6 max-w-6xl w-full max-h-[90vh] overflow-y-auto"
         initial={{ scale: 0.9, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
@@ -38,6 +40,7 @@ export default function ToolComparison({
         <div className="flex items-center justify-between mb-6">
           <h2 className="text-2xl font-bold text-white">Tool Comparison</h2>
           <button
+            aria-label="Close comparison"
             onClick={onClose}
             className="p-2 hover:bg-white/10 rounded-lg transition-colors"
           >
@@ -60,6 +63,7 @@ export default function ToolComparison({
                         {tool.name}
                       </span>
                       <button
+                        aria-label={`Remove ${tool.name}`}
                         onClick={() => onRemoveTool(tool.id)}
                         className="p-1 hover:bg-red-500/20 rounded transition-colors"
                       >

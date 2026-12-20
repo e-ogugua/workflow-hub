@@ -9,6 +9,7 @@ Workflow Hub is a React-based single-page application that provides a directory 
 ## Technology Stack
 
 ### Core Technologies
+
 - **React 18**: Component-based UI framework with hooks
 - **TypeScript**: Type-safe JavaScript for enhanced development experience
 - **Vite**: Fast build tool and development server
@@ -16,6 +17,7 @@ Workflow Hub is a React-based single-page application that provides a directory 
 - **Framer Motion**: Animation and gesture library
 
 ### Development Tools
+
 - **ESLint**: Code linting and style enforcement
 - **Prettier**: Code formatting
 - **Jest**: Unit testing framework
@@ -25,6 +27,7 @@ Workflow Hub is a React-based single-page application that provides a directory 
 ## Development Environment Setup
 
 ### System Requirements
+
 - Node.js 18.0 or higher
 - npm 8.0 or higher (or yarn 1.22+)
 - Modern web browser (Chrome 90+, Firefox 88+, Safari 14+)
@@ -32,17 +35,20 @@ Workflow Hub is a React-based single-page application that provides a directory 
 ### Installation Steps
 
 1. **Clone Repository**
+
    ```bash
    git clone https://github.com/e-ogugua/workflow-hub.git
    cd workflow-hub
    ```
 
 2. **Install Dependencies**
+
    ```bash
    npm install
    ```
 
 3. **Environment Configuration**
+
    ```bash
    # Copy environment template (if available)
    cp .env.example .env.local
@@ -53,6 +59,7 @@ Workflow Hub is a React-based single-page application that provides a directory 
    ```
 
 4. **Start Development Server**
+
    ```bash
    npm run dev
    ```
@@ -123,12 +130,14 @@ src/
 ### Component Architecture
 
 #### Data Flow
+
 1. **App.tsx** serves as the main container and routing hub
 2. **Tools data** is loaded asynchronously from JSON files
 3. **State management** uses React hooks with memoization
 4. **Component communication** through props and callbacks
 
 #### State Management Strategy
+
 - **Local state**: Component-specific data using useState
 - **Derived state**: Computed values using useMemo
 - **Side effects**: Data loading and API calls using useEffect
@@ -139,18 +148,21 @@ src/
 ### Code Style Guidelines
 
 #### TypeScript
+
 - Use strict type checking
 - Define interfaces for all data structures
 - Implement proper error handling
 - Maintain comprehensive type coverage
 
 #### React Patterns
+
 - Prefer functional components with hooks
 - Use custom hooks for reusable logic
 - Implement proper cleanup in useEffect
 - Follow single responsibility principle
 
 #### CSS and Styling
+
 - Use Tailwind utility classes consistently
 - Follow mobile-first responsive design
 - Implement CSS custom properties for theming
@@ -159,12 +171,14 @@ src/
 ### Performance Optimization
 
 #### Bundle Optimization
+
 - Lazy load route components
 - Split vendor dependencies
 - Optimize images and assets
 - Use code splitting for large components
 
 #### Runtime Performance
+
 - Memoize expensive calculations
 - Use React.memo for re-render prevention
 - Implement virtual scrolling for large lists
@@ -173,12 +187,14 @@ src/
 ### Accessibility Implementation
 
 #### WCAG Compliance
+
 - Maintain 4.5:1 contrast ratios
 - Implement proper heading hierarchy
 - Use semantic HTML elements
 - Provide alternative text for images
 
 #### Motion and Animation
+
 - Respect prefers-reduced-motion
 - Use meaningful animation timing
 - Provide static alternatives
@@ -187,18 +203,21 @@ src/
 ## Testing Strategy
 
 ### Unit Testing
+
 - Component rendering tests
 - Hook logic testing
 - Utility function testing
 - Mock external dependencies
 
 ### Integration Testing
+
 - Component interaction testing
 - State management testing
 - API integration testing
 - Error boundary testing
 
 ### End-to-End Testing
+
 - User journey testing
 - Cross-browser compatibility
 - Mobile responsiveness testing
@@ -207,6 +226,7 @@ src/
 ## Deployment and Production
 
 ### Build Process
+
 ```bash
 # Build for production
 npm run build
@@ -219,12 +239,14 @@ npm run build -- --analyze
 ```
 
 ### Performance Monitoring
+
 - Monitor Core Web Vitals
 - Track bundle size trends
 - Monitor user interaction metrics
 - Set up error tracking
 
 ### Production Checklist
+
 - [ ] All tests passing
 - [ ] Accessibility audit completed
 - [ ] Performance metrics within targets
@@ -237,21 +259,25 @@ npm run build -- --analyze
 ### Common Issues
 
 #### Development Server Issues
+
 - Clear node_modules and reinstall
 - Check for port conflicts
 - Verify Node.js version compatibility
 
 #### Build Errors
+
 - Check TypeScript compilation
 - Verify all dependencies installed
 - Review import path correctness
 
 #### Runtime Errors
+
 - Check browser console for errors
 - Verify API endpoints accessibility
 - Test with different browsers
 
 ### Performance Issues
+
 - Profile React component renders
 - Check for unnecessary re-renders
 - Optimize bundle imports
@@ -264,6 +290,7 @@ See [CONTRIBUTING.md](../CONTRIBUTING.md) for detailed contribution guidelines a
 ## Support
 
 For development support:
+
 - Check existing issues and documentation
 - Review browser developer tools
 - Test in different environments

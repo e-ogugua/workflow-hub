@@ -13,24 +13,28 @@ Workflow Hub serves as a comprehensive discovery platform for AI tools and techn
 ## Core Features
 
 ### Discovery Engine
+
 - Real-time search across tool names, descriptions, and features
 - Category-based filtering with visual feedback
 - Multi-criteria sorting by name, rating, popularity, or pricing
 - Side-by-side comparison of up to 4 tools with feature analysis
 
 ### Design System
+
 - Dark theme with gradient effects and backdrop blur
 - Mobile-first responsive design for all screen sizes
 - Smooth animations using Framer Motion
 - Consistent branding with custom logo and color scheme
 
 ### Tools Database
+
 - 42 AI tools from industry leaders and emerging providers
 - 8 categories: Text & Writing, Image Generation, Code & Development, Video & Animation, Audio & Music, Search & Research, Design & Creativity, Productivity
 - Detailed metadata including use cases, alternatives, pricing, and difficulty levels
 - Regional focus with tools for African markets
 
 ### Enterprise Features
+
 - Professional branding with custom logos and social media integration
 - SEO optimization with meta tags, Open Graph, and Twitter Cards
 - Performance optimization with efficient state management
@@ -39,6 +43,7 @@ Workflow Hub serves as a comprehensive discovery platform for AI tools and techn
 ## Technology Stack
 
 ### Core Technologies
+
 - React 18 + TypeScript for type-safe, scalable frontend architecture
 - Vite for fast build tool and development experience
 - Tailwind CSS for utility-first styling with custom design system
@@ -46,6 +51,7 @@ Workflow Hub serves as a comprehensive discovery platform for AI tools and techn
 - Vercel for deployment and hosting
 
 ### Performance
+
 - Sub-second load times with optimized assets
 - Mobile-first responsive design for all screen sizes
 - Efficient state management with React hooks and memoization
@@ -54,10 +60,12 @@ Workflow Hub serves as a comprehensive discovery platform for AI tools and techn
 ## Setup
 
 ### Prerequisites
+
 - Node.js 18+
 - npm or yarn package manager
 
 ### Installation
+
 ```bash
 # Clone the repository
 git clone https://github.com/e-ogugua/workflow-hub.git
@@ -73,6 +81,7 @@ npm run dev
 ```
 
 ### Production Build
+
 ```bash
 # Build for production
 npm run build
@@ -84,6 +93,7 @@ npm run preview
 ## Development Onboarding
 
 ### Local Development Checklist
+
 - [ ] Clone repository and install dependencies
 - [ ] Configure environment variables (if required)
 - [ ] Run `npm run dev` to start development server
@@ -95,6 +105,7 @@ npm run preview
 - [ ] Review linting: `npm run lint`
 
 ### Testing Guide
+
 ```bash
 # Run unit tests
 npm run test
@@ -112,6 +123,7 @@ npm run test:e2e
 ## Architecture
 
 ### Module Structure
+
 ```
 src/
 ├── components/          # Reusable UI components
@@ -133,19 +145,20 @@ src/
 
 ### Component Responsibilities
 
-| Component | Responsibility | Key Features |
-|-----------|----------------|--------------|
-| Header | Navigation | Mobile menu, search, branding |
-| Hero | Landing | Search interface, statistics, CTA |
-| Categories | Filtering | Category selection, visual feedback |
-| ToolsGrid | Display | Tool cards, responsive grid, sorting |
-| ToolComparison | Analysis | Side-by-side comparison, feature matrix |
-| ContentHub | Education | Articles, tutorials, guides |
-| Footer | Information | Links, social media, legal |
+| Component      | Responsibility | Key Features                            |
+| -------------- | -------------- | --------------------------------------- |
+| Header         | Navigation     | Mobile menu, search, branding           |
+| Hero           | Landing        | Search interface, statistics, CTA       |
+| Categories     | Filtering      | Category selection, visual feedback     |
+| ToolsGrid      | Display        | Tool cards, responsive grid, sorting    |
+| ToolComparison | Analysis       | Side-by-side comparison, feature matrix |
+| ContentHub     | Education      | Articles, tutorials, guides             |
+| Footer         | Information    | Links, social media, legal              |
 
 ## Version History
 
 ### v4.0.0 (Current)
+
 - Enhanced accessibility with useReducedMotion implementation
 - Advanced responsive design for all screen sizes (320px - 1920px+)
 - Improved glass morphism effects with better contrast
@@ -153,18 +166,21 @@ src/
 - Professional documentation and development guides
 
 ### v3.0.0
+
 - Complete redesign with modern glass morphism UI
 - Mobile-first responsive architecture
 - Enhanced search and filtering capabilities
 - Integration with external APIs and services
 
 ### v2.0.0
+
 - Professional branding and design system
 - Advanced comparison tools and content hub
 - Performance optimizations and SEO improvements
 - Developer experience enhancements
 
 ### v1.0.0
+
 - Initial concept and basic tool directory
 - Simple search and category filtering
 - Basic responsive design implementation
@@ -192,15 +208,18 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 Full-stack developer and AI enthusiast specializing in modern web technologies and user experience design.
 
 ### Professional Profiles
+
 - Portfolio: [ceodev.vercel.app](https://ceodev.vercel.app)
 - LinkedIn: [linkedin.com/in/emmanuelogugua](https://linkedin.com/in/emmanuelogugua)
 - GitHub: [github.com/e-ogugua](https://github.com/e-ogugua)
 
 ### Contact
+
 - Email: emmachuka@gmail.com
 - Location: Nigeria
 
 ### Ecosystem Links
+
 - EmmanuelOS: https://github.com/e-ogugua/emmanuelos
 - Portfolio Hub: https://ceodev.vercel.app/
 
@@ -218,22 +237,26 @@ https://github.com/e-ogugua/workflow-hub/issues?q=is%3Aissue+Roadmap
 ## Acknowledgments
 
 ### Technology Partners
+
 - React Team for the web framework
 - Tailwind CSS for the utility-first styling approach
 - Framer Motion for animation capabilities
 - Vercel for deployment infrastructure
 
 ### AI Community
+
 - OpenAI for conversational AI development
 - Anthropic for safe AI development practices
 - Stability AI for image generation technology
 - Hugging Face for the open-source AI ecosystem
 
 ### Design Inspiration
+
 - Modern SaaS applications for user experience patterns
 - Professional design systems for aesthetic and functionality balance
 - Mobile-first approaches for cross-device compatibility
 
 ## Links
+
 - Releases: https://github.com/e-ogugua/workflow-hub/releases
 - Security Policy: ./SECURITY.md

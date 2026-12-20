@@ -164,6 +164,7 @@ export default function ContentHub({ onContentClick }: ContentHubProps) {
 
   return (
     <motion.section
+      aria-label="Content Hub"
       className="container mx-auto px-6 py-16"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
@@ -182,16 +183,23 @@ export default function ContentHub({ onContentClick }: ContentHubProps) {
         <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
           <input
             type="text"
+            aria-label="Search content"
             placeholder="Search content..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="w-full md:w-1/3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3 text-white placeholder-gray-400 outline-none focus:border-ai-primary transition-colors"
           />
 
-          <div className="flex flex-wrap gap-2">
+          <div
+            role="group"
+            aria-label="Categories"
+            className="flex flex-wrap gap-2"
+          >
             {categories.map((category) => (
               <button
                 key={category}
+                type="button"
+                aria-pressed={activeCategory === category}
                 onClick={() => setActiveCategory(category)}
                 className={`px-4 py-2 rounded-lg transition-colors ${
                   activeCategory === category
@@ -211,14 +219,13 @@ export default function ContentHub({ onContentClick }: ContentHubProps) {
         {filteredContent.map((item, index) => {
           const Icon = getIcon(item.type);
           return (
-            <motion.div
+            <motion.article
               key={item.id}
-              className="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20 hover:bg-white/15 transition-all duration-300 cursor-pointer"
+              className="relative bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20 hover:bg-white/15 transition-all duration-300 cursor-pointer"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
               whileHover={{ scale: 1.02 }}
-              onClick={() => onContentClick?.(item.id)}
             >
               <div className="flex items-start justify-between mb-4">
                 <div className="flex items-center space-x-3">
@@ -227,6 +234,7 @@ export default function ContentHub({ onContentClick }: ContentHubProps) {
                   </div>
                   <div>
                     <span
+                      data-difficulty={item.difficulty}
                       className={`px-2 py-1 rounded text-xs ${getDifficultyColor(item.difficulty)}`}
                     >
                       {item.difficulty}
@@ -263,10 +271,27 @@ export default function ContentHub({ onContentClick }: ContentHubProps) {
                 ))}
               </div>
 
-              <button className="w-full bg-ai-primary hover:bg-indigo-600 py-2 px-4 rounded-lg text-sm font-medium transition-colors">
+              <a
+                href={`/content/${item.id}`}
+                aria-label={`Read more about ${item.title}`}
+                onClick={(event) => {
+                  if (
+                    !onContentClick ||
+                    event.button !== 0 ||
+                    event.metaKey ||
+                    event.ctrlKey ||
+                    event.altKey ||
+                    event.shiftKey
+                  )
+                    return;
+                  event.preventDefault();
+                  onContentClick(item.id);
+                }}
+                className="block text-center after:absolute after:inset-0 after:rounded-xl w-full bg-ai-primary hover:bg-indigo-600 py-2 px-4 rounded-lg text-sm font-medium transition-colors"
+              >
                 Read More
-              </button>
-            </motion.div>
+              </a>
+            </motion.article>
           );
         })}
       </div>

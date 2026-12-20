@@ -19,6 +19,7 @@ const Header: React.FC<HeaderProps> = ({ onSubmitTool }) => {
 ```
 
 #### Props
+
 - `onSubmitTool?: () => void` - Optional callback for tool submission
 
 ### Hero Component
@@ -42,6 +43,7 @@ const Hero: React.FC<HeroProps> = ({ searchTerm, onSearchChange, stats }) => {
 ```
 
 #### Props
+
 - `searchTerm: string` - Current search query value
 - `onSearchChange: (value: string) => void` - Search input change handler
 - `stats: StatsArray` - Platform statistics for display
@@ -60,13 +62,14 @@ interface CategoriesProps {
 const Categories: React.FC<CategoriesProps> = ({
   categories,
   activeCategory,
-  onCategoryChange
+  onCategoryChange,
 }) => {
   // Component implementation
 };
 ```
 
 #### Props
+
 - `categories: Category[]` - Available categories array
 - `activeCategory: string` - Currently selected category ID
 - `onCategoryChange: (category: string) => void` - Category selection handler
@@ -87,13 +90,14 @@ const ToolsGrid: React.FC<ToolsGridProps> = ({
   tools,
   onTryNow,
   onAddToComparison,
-  comparisonTools
+  comparisonTools,
 }) => {
   // Component implementation
 };
 ```
 
 #### Props
+
 - `tools: Tool[]` - Array of tools to display
 - `onTryNow: (tool: Tool) => void` - Tool selection handler
 - `onAddToComparison?: (tool: Tool) => void` - Optional comparison handler
@@ -111,19 +115,19 @@ interface Tool {
   name: string;
   description: string;
   category: string;
-  icon: string;              // Icon identifier for component mapping
-  color: string;             // Gradient color scheme
-  rating: number;           // User rating (0-5)
-  users: string;            // User count (formatted string)
-  pricing: 'Free' | 'Freemium' | 'Paid';
-  difficulty: 'Beginner' | 'Intermediate' | 'Advanced';
-  features: string[];       // Key features list
-  useCases: string[];       // Practical use cases
-  alternatives: string[];   // Alternative tools
-  region?: string;          // Geographic focus
-  tags?: string[];         // Descriptive tags
-  url: string;              // Official website
-  apiUrl?: string;          // API documentation URL
+  icon: string; // Icon identifier for component mapping
+  color: string; // Gradient color scheme
+  rating: number; // User rating (0-5)
+  users: string; // User count (formatted string)
+  pricing: "Free" | "Freemium" | "Paid";
+  difficulty: "Beginner" | "Intermediate" | "Advanced";
+  features: string[]; // Key features list
+  useCases: string[]; // Practical use cases
+  alternatives: string[]; // Alternative tools
+  region?: string; // Geographic focus
+  tags?: string[]; // Descriptive tags
+  url: string; // Official website
+  apiUrl?: string; // API documentation URL
 }
 ```
 
@@ -135,9 +139,9 @@ Category definition with icon mapping and metadata.
 interface Category {
   id: string;
   name: string;
-  icon: string;              // Icon identifier for component mapping
-  description?: string;      // Category description
-  toolCount?: number;        // Number of tools in category
+  icon: string; // Icon identifier for component mapping
+  description?: string; // Category description
+  toolCount?: number; // Number of tools in category
 }
 ```
 
@@ -171,7 +175,7 @@ export const loadToolsData = async (): Promise<{
     const categoriesResponse = await fetch("/data/categories.json");
     return {
       tools: await toolsResponse.json(),
-      categories: await categoriesResponse.json()
+      categories: await categoriesResponse.json(),
     };
   } catch (error) {
     console.error("Failed to load tools data:", error);
@@ -186,7 +190,9 @@ Icon component resolution from string identifiers.
 
 ```typescript
 // Map string identifiers to React components
-export const getIconComponent = (iconName: string): React.ComponentType<{
+export const getIconComponent = (
+  iconName: string,
+): React.ComponentType<{
   className?: string;
 }> => {
   const iconMap: Record<string, React.ComponentType<any>> = {
@@ -221,7 +227,7 @@ const variants = prefersReducedMotion
   ? { hidden: { opacity: 0 }, visible: { opacity: 1 } }
   : {
       hidden: { opacity: 0, y: 20 },
-      visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
+      visible: { opacity: 1, y: 0, transition: { duration: 0.6 } },
     };
 ```
 
@@ -296,11 +302,13 @@ const fetchWithErrorHandling = async (url: string) => {
 ## Performance Metrics
 
 ### Core Web Vitals Targets
+
 - **LCP (Largest Contentful Paint)**: < 2.5s
 - **FID (First Input Delay)**: < 100ms
 - **CLS (Cumulative Layout Shift)**: < 0.1
 
 ### Bundle Size Limits
+
 - **Main bundle**: < 50 kB gzipped
 - **Vendor chunks**: < 100 kB gzipped
 - **Total application**: < 150 kB gzipped
@@ -308,27 +316,35 @@ const fetchWithErrorHandling = async (url: string) => {
 ## Browser Support
 
 ### Supported Browsers
+
 - Chrome 90+
 - Firefox 88+
 - Safari 14+
 - Edge 90+
 
 ### Feature Detection
+
 ```typescript
 // Check for required browser features
-const supportsIntersectionObserver = 'IntersectionObserver' in window;
-const supportsWebP = document.createElement('canvas').toDataURL('image/webp').indexOf('data:image/webp') === 0;
+const supportsIntersectionObserver = "IntersectionObserver" in window;
+const supportsWebP =
+  document
+    .createElement("canvas")
+    .toDataURL("image/webp")
+    .indexOf("data:image/webp") === 0;
 ```
 
 ## Accessibility API
 
 ### Screen Reader Support
+
 - Semantic HTML structure
 - ARIA labels and descriptions
 - Live region announcements
 - Keyboard navigation support
 
 ### Motion Preferences
+
 - Respects `prefers-reduced-motion`
 - Provides static alternatives
 - Maintains functionality without animations
@@ -336,6 +352,7 @@ const supportsWebP = document.createElement('canvas').toDataURL('image/webp').in
 ## Testing API
 
 ### Component Testing
+
 ```typescript
 import { render, screen, fireEvent } from '@testing-library/react';
 import { ToolCard } from './ToolCard';
@@ -356,16 +373,17 @@ test('renders tool information', () => {
 ```
 
 ### Hook Testing
-```typescript
-import { renderHook } from '@testing-library/react';
-import { useReducedMotion } from './useReducedMotion';
 
-test('respects motion preferences', () => {
+```typescript
+import { renderHook } from "@testing-library/react";
+import { useReducedMotion } from "./useReducedMotion";
+
+test("respects motion preferences", () => {
   // Mock matchMedia
-  Object.defineProperty(window, 'matchMedia', {
+  Object.defineProperty(window, "matchMedia", {
     writable: true,
-    value: jest.fn().mockImplementation(query => ({
-      matches: query === '(prefers-reduced-motion: reduce)',
+    value: jest.fn().mockImplementation((query) => ({
+      matches: query === "(prefers-reduced-motion: reduce)",
       media: query,
       onchange: null,
       addListener: jest.fn(),
@@ -386,12 +404,14 @@ test('respects motion preferences', () => {
 ### Version Upgrade Procedures
 
 #### React 18 Migration
+
 1. Update React and React DOM to version 18
 2. Verify Strict Mode compatibility
 3. Test concurrent features impact
 4. Update TypeScript types
 
 #### Vite Migration
+
 1. Update Vite to latest version
 2. Review build configuration changes
 3. Test development server functionality
@@ -400,24 +420,28 @@ test('respects motion preferences', () => {
 ## API Changelog
 
 ### v4.0.0 (Current)
+
 - Added useReducedMotion hook for accessibility
 - Enhanced responsive breakpoints (320px - 1920px+)
 - Improved glass morphism effects
 - Added comprehensive error boundaries
 
 ### v3.0.0
+
 - Complete component architecture redesign
 - TypeScript migration completion
 - Performance optimization implementation
 - Accessibility features introduction
 
 ### v2.0.0
+
 - Initial React component structure
 - Basic TypeScript implementation
 - Tailwind CSS integration
 - Framer Motion animations
 
 ### v1.0.0
+
 - Initial vanilla JavaScript implementation
 - Basic HTML/CSS structure
 - Simple tool directory functionality
@@ -425,6 +449,7 @@ test('respects motion preferences', () => {
 ## Support and Maintenance
 
 For API support and questions:
+
 - Review component documentation
 - Check TypeScript definitions
 - Test with provided examples

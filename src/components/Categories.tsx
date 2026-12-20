@@ -28,7 +28,8 @@ export default function Categories({
           Explore AI Categories
         </h3>
         <p className="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto">
-          Discover AI tools organized by category to find what you need for your workflow
+          Discover AI tools organized by category to find what you need for your
+          workflow
         </p>
       </div>
 

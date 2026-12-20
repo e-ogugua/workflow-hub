@@ -14,12 +14,14 @@ Workflow Hub follows modern React development practices with emphasis on accessi
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js 18.0 or higher
 - npm or yarn package manager
 - Modern code editor (VS Code recommended)
 - Git for version control
 
 ### Development Setup
+
 ```bash
 # Fork the repository
 git clone https://github.com/YOUR_USERNAME/workflow-hub.git
@@ -42,18 +44,21 @@ npm run format
 ## Code Standards
 
 ### TypeScript Guidelines
+
 - Use strict TypeScript configuration
 - Define interfaces for all data structures
 - Implement proper error handling with typed exceptions
 - Maintain 100% type coverage for public APIs
 
 ### React Patterns
+
 - Use functional components with hooks
 - Implement React.memo for performance-critical components
 - Follow custom hooks pattern for reusable logic
 - Use proper key props in lists and iterations
 
 ### CSS and Styling
+
 - Follow BEM methodology for component naming
 - Use Tailwind utility classes consistently
 - Maintain responsive design patterns
@@ -62,6 +67,7 @@ npm run format
 ## Component Development
 
 ### Component Structure
+
 Each component should follow this pattern:
 
 ```typescript
@@ -87,6 +93,7 @@ export const ComponentName: React.FC<ComponentNameProps> = ({
 ```
 
 ### Accessibility Requirements
+
 - All interactive elements must have proper ARIA labels
 - Implement keyboard navigation support
 - Respect user motion preferences (useReducedMotion)
@@ -94,6 +101,7 @@ export const ComponentName: React.FC<ComponentNameProps> = ({
 - Support screen reader announcements
 
 ### Performance Requirements
+
 - Use React.memo for components that re-render frequently
 - Implement useMemo for expensive calculations
 - Use useCallback for event handlers
@@ -103,17 +111,20 @@ export const ComponentName: React.FC<ComponentNameProps> = ({
 ## Testing Requirements
 
 ### Unit Testing
+
 - Write tests for all utility functions
 - Test component rendering and user interactions
 - Mock external dependencies appropriately
 - Maintain minimum 80% code coverage
 
 ### Integration Testing
+
 - Test component integration points
 - Validate data flow between components
 - Test error boundaries and edge cases
 
 ### Accessibility Testing
+
 - Use axe-core for automated accessibility testing
 - Manual testing with screen readers
 - Keyboard-only navigation testing
@@ -122,7 +133,9 @@ export const ComponentName: React.FC<ComponentNameProps> = ({
 ## Pull Request Process
 
 ### Before Submission
+
 1. **Code Quality Checks**
+
    ```bash
    npm run lint          # ESLint validation
    npm run format        # Prettier formatting
@@ -141,26 +154,32 @@ export const ComponentName: React.FC<ComponentNameProps> = ({
    - Test on multiple device sizes
 
 ### Pull Request Template
+
 ```markdown
 ## Description
+
 Brief description of changes and their purpose.
 
 ## Type of Change
+
 - [ ] Bug fix
 - [ ] New feature
 - [ ] Breaking change
 - [ ] Documentation update
 
 ## Testing
+
 - [ ] Unit tests added/updated
 - [ ] Integration tests added/updated
 - [ ] Accessibility testing completed
 - [ ] Performance impact assessed
 
 ## Screenshots
+
 Before/after screenshots if UI changes are involved.
 
 ## Checklist
+
 - [ ] Code follows project style guidelines
 - [ ] Self-review completed
 - [ ] Tests pass
@@ -171,6 +190,7 @@ Before/after screenshots if UI changes are involved.
 ## Git Workflow
 
 ### Branch Naming Convention
+
 ```
 feature/brief-description
 bugfix/issue-description
@@ -179,6 +199,7 @@ docs/documentation-update
 ```
 
 ### Commit Message Format
+
 ```
 type(scope): brief description
 
@@ -188,6 +209,7 @@ type(scope): brief description
 ```
 
 ### Commit Types
+
 - **feat**: New feature implementation
 - **fix**: Bug fix
 - **docs**: Documentation changes
@@ -199,6 +221,7 @@ type(scope): brief description
 ## Development Tools
 
 ### Required Tools
+
 - **ESLint**: Code linting and style enforcement
 - **Prettier**: Code formatting
 - **TypeScript**: Type checking
@@ -206,6 +229,7 @@ type(scope): brief description
 - **Playwright**: End-to-end testing
 
 ### Recommended Extensions
+
 - **ESLint**: Code linting in editor
 - **Prettier**: Code formatting
 - **Tailwind CSS IntelliSense**: CSS utility suggestions
@@ -215,6 +239,7 @@ type(scope): brief description
 ## Code Review Process
 
 ### Review Criteria
+
 - **Functionality**: Does it work as intended?
 - **Performance**: Does it impact application performance?
 - **Accessibility**: Does it maintain accessibility standards?
@@ -222,6 +247,7 @@ type(scope): brief description
 - **Testing**: Are appropriate tests included?
 
 ### Review Checklist
+
 - [ ] Code follows established patterns
 - [ ] Proper TypeScript typing implemented
 - [ ] Accessibility requirements met
@@ -250,12 +276,14 @@ When reporting issues, include:
 ## Community Guidelines
 
 ### Professional Conduct
+
 - Maintain respectful and professional communication
 - Focus on technical merit of contributions
 - Provide constructive feedback
 - Acknowledge diverse perspectives and experiences
 
 ### Contribution Recognition
+
 - All contributors are credited in documentation
 - Significant contributions may be highlighted in release notes
 - Contributors gain visibility in the AI developer community
@@ -267,6 +295,7 @@ All contributions are subject to the MIT License. By contributing, you agree tha
 ## Support
 
 For questions or support:
+
 - Create an issue for technical questions
 - Join community discussions
 - Review existing documentation first
@@ -274,4 +303,4 @@ For questions or support:
 
 ---
 
-*These contribution guidelines ensure Workflow Hub maintains high standards of code quality, accessibility, and performance while fostering a welcoming developer community.*
+_These contribution guidelines ensure Workflow Hub maintains high standards of code quality, accessibility, and performance while fostering a welcoming developer community._
